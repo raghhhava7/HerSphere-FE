@@ -1,6 +1,6 @@
 // API Constants
 export const API = {
-  BASE_URL: 'http://10.37.63.88:3001', // Using Android emulator localhost mapping for better connectivity
+  BASE_URL: 'https://her-sphere-be-app.vercel.app', // Production backend URL
   ENDPOINTS: {
     AUTH: {
       LOGIN: '/auth/login',
